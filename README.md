@@ -1,6 +1,6 @@
 # Projet Techniques de prévision, ODD 7 : prévoir la production renouvelable en France
 
-Groupe : Rayen Zayen, Yahia Kouroghli, Aziz Jlassi, Amine Akermi, Moetaz Bellaj, Jihed Marzouki
+Groupe : Aziz Jlassi
 Encadrante : Dr. Hela Hammami · 3LBC BI · 2026/2027
 
 ## Contenu du dépôt
